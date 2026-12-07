@@ -1,0 +1,6 @@
+pipecat-ai[openai,azure]>=1.18
+fastapi
+uvicorn
+python-dotenv
+plivo
+python-multipart

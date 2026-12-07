@@ -1,0 +1,12 @@
+[project]
+name = "plivo-azure-realtime"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2",
+    "pipecat-ai[azure,openai]>=1.18",
+    "plivo>=4.63.1",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "uvicorn>=0.55.0",
+]
